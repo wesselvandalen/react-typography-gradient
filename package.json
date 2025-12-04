@@ -1,0 +1,25 @@
+{
+  "name": "react-typography-gradient",
+  "version": "1.1.0",
+  "description": "A React library to use gradient typography.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wesselvandalen/react-typography-gradient.git"
+  },
+  "keywords": [
+    "react",
+    "typography",
+    "gradient"
+  ],
+  "author": "wesselvandalen",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/wesselvandalen/react-typography-gradient/issues"
+  },
+  "homepage": "https://github.com/wesselvandalen/react-typography-gradient#readme"
+}
