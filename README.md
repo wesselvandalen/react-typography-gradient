@@ -1,6 +1,6 @@
 # React-typography-gradient
 
-Always wanted those smooth Apple gradient texts, but not the frustration of CSS? React-typography-gradient is a library for React, which allows you to create clean, light-weight and easy-to-use React code.
+Always wanted those smooth Apple gradient texts, but not the frustration of CSS? React-typography-gradient is a library for React, which allows you to create clean, light-weight and easy-to-use gradients for your typography.
 
 ## Installation
 
@@ -25,7 +25,7 @@ const purple_blue = createGradient(["#e022f5", "#3cc1ff", "#2278db"]);
 
 Result:
 
-<img src="./assets/rtg-text.png" alt="A text that says React-typography-gradient in a purple-pink-orange gradient style." style="border-radius: 12px; max-width: 720px;" />
+<img src="./assets/rtg-text.png" alt="A text that says React-typography-gradient in a purple-pink-orange gradient style." style="border-radius: 12px; max-width: 720px; width: 100%;" />
 
 ## Functions
 
@@ -35,9 +35,3 @@ Result:
 ```jsx 
 const purple_blue = createGradient(["#e022f5", "rgb(60 193 255)", "hsl(300, 100%, 50%, .3)", "lab(50 80 30)"]);
 ```
-
-
-
-## Source code
-
-See <a href="https://github.com/wesselvandalen/react-typography-gradient">https://github.com/wesselvandalen/react-typography-gradient</a>
